@@ -1,0 +1,28 @@
+CORDIC Q2.14 base=0x44A00000
+deg  cos_q14  sin_q14
+-180  -16384  1
+-150  -14190  -8192
+-120  -8192  -14190
+-90  0  -16384
+-60  8192  -14190
+-45  11586  -11585
+-30  14190  -8192
+0  16384  1
+30  14190  8192
+45  11585  11586
+60  8192  14190
+90  1  16384
+120  -8192  14190
+150  -14190  8192
+180  -16384  1
+N=3601  MAX_ABS      RMS          peak_angle(0.1deg)
+cos   0.00016266   0.00004164   845
+sin   0.00016270   0.00004242   1745
+ACCURACY PASS (4 LSB)
+AXI Timer 0: 7 trials, 128 pairs/batch, overhead=61 ticks
+path    median_batch_ticks   ticks/pair (rounded)
+libm    4101010   32039
+HW+AXI  582618   4552
+speedup_x1000=7039 (libm / HW+AXI)
+HW faster
+END

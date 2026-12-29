@@ -1,0 +1,21 @@
+VCD info: dumpfile core.vcd opened for output.
+deg=-90 q=-25736 cos=0.00000000 sin=-1.00000000 abs_cos=0.000000000 abs_sin=0.000000000
+PASS -90
+deg=-60 q=-17157 cos=0.50000000 sin=-0.86608887 abs_cos=0.000000000 abs_sin=0.000063463
+PASS -60
+deg=-45 q=-12868 cos=0.70715332 sin=-0.70709229 abs_cos=0.000046539 abs_sin=0.000014496
+PASS -45
+deg=-30 q=-8579 cos=0.86608887 sin=-0.50000000 abs_cos=0.000063463 abs_sin=0.000000000
+PASS -30
+deg=0 q=0 cos=1.00000000 sin=0.00006104 abs_cos=0.000000000 abs_sin=0.000061035
+PASS 0
+deg=30 q=8579 cos=0.86608887 sin=0.50000000 abs_cos=0.000063463 abs_sin=0.000000000
+PASS 30
+deg=45 q=12868 cos=0.70709229 sin=0.70715332 abs_cos=0.000014496 abs_sin=0.000046539
+PASS 45
+deg=60 q=17157 cos=0.50000000 sin=0.86608887 abs_cos=0.000000000 abs_sin=0.000063463
+PASS 60
+deg=90 q=25736 cos=0.00006104 sin=1.00000000 abs_cos=0.000061035 abs_sin=0.000000000
+PASS 90
+CORE PASS 9/9
+../../tb/tb_cordic_core.v:49: $finish called at 1830000 (1ps)

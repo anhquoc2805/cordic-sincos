@@ -1,0 +1,2 @@
+AXI PASS starts=3 resets=1
+../../tb/tb_axi.v:73: $finish called at 2050000 (1ps)
