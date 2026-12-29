@@ -77,6 +77,10 @@ Thời gian HW+AXI gồm quy đổi góc, ghi `ANGLE`, phát `START`, thăm dò 
 
 [Chạy thử nghiệm trên kit Arty A7-35T (MP4, 5,94 MB)](docs/arty-a7-35t.mp4)
 
+
+https://github.com/user-attachments/assets/91f10f2b-0056-4571-bc93-94c14aa2915f
+
+
 ## Kiểm chứng và tài nguyên
 
 | Hạng mục | Kết quả |
