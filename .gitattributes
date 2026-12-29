@@ -23,4 +23,4 @@ Makefile text eol=lf
 *.bit binary
 *.xsa binary
 *.elf binary
-ip_repo/* linguist-vendored
+ip_repo/** linguist-vendored

@@ -2,9 +2,7 @@
 
 ## Tổng quan
 
-`cordic_ip` tính đồng thời $\sin(\theta)$ và $\cos(\theta)$ bằng thuật toán CORDIC ở chế độ xoay (rotation mode). Góc vào tính theo radian. Đầu vào và hai đầu ra dùng số dấu phẩy cố định 16 bit có dấu `Q2.14`. Miền góc $[-\pi/2, +\pi/2]$ tương ứng với miền mã nguyên `[-25736, +25736]`.
-
-Lõi được mô tả bằng Verilog, chỉ dùng phép dịch bit và cộng/trừ nên không cần DSP48E1. Trên kit Digilent Arty A7-35T (`xc7a35ticsg324-1L`), IP chạy ở 100 MHz và nhận lệnh từ MicroBlaze v11.0 qua AXI4-Lite.
+`cordic_ip` tính đồng thời $\sin(\theta)$ và $\cos(\theta)$ bằng thuật toán CORDIC ở chế độ xoay (rotation mode). Góc vào tính theo radian. Đầu vào và hai đầu ra dùng số dấu phẩy cố định 16 bit có dấu `Q2.14`. Miền góc $[-\pi/2, +\pi/2]$ tương ứng với miền mã nguyên `[-25736, +25736]`. Lõi chỉ dùng phép dịch bit và cộng/trừ, IP chạy ở 100 MHz và nhận lệnh từ MicroBlaze qua AXI4-Lite.
 
 Báo cáo đầy đủ: [BaoCao.pdf](BaoCao.pdf).
 
