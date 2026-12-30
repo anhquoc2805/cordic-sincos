@@ -127,7 +127,7 @@ verification/   Mô hình Python, dữ liệu RTL, đồ thị và bản tin UAR
 docs/           Ảnh minh họa và video chạy kit
 ```
 
-## Hướng dẫn sử dụng
+## Cách sử dụng file
 
 Chạy các lệnh từ thư mục gốc của repository.
 
@@ -137,7 +137,7 @@ Chạy các lệnh từ thư mục gốc của repository.
 bash sim/run.sh
 ```
 
-Kết quả mới nằm trong `build/icarus/`. Mở `core.vcd` bằng GTKWave để xem dạng sóng. Với Vivado 2022.2, chạy `sim\xsim.bat` trong Vivado Command Prompt. Để xem dạng sóng AXI trong một phiên Vivado mới, nhập `set tb tb_axi` rồi `source sim/sim.tcl` trong Tcl Console.
+Kết quả mới nằm trong `build/icarus/`. Mở `core.vcd` bằng GTKWave để xem dạng sóng. Với Vivado , chạy `sim\xsim.bat` trong Vivado Command Prompt. Để xem dạng sóng AXI trong một phiên Vivado mới, nhập `set tb tb_axi` rồi `source sim/sim.tcl` trong Tcl Console.
 
 **Kiểm chứng dữ liệu có sẵn** và vẽ lại hai đồ thị trong `docs/`. Lệnh đầu chỉ dùng thư viện chuẩn Python. Lệnh thứ hai cần NumPy và Matplotlib.
 
@@ -146,7 +146,7 @@ python3 verification/check.py
 python3 verification/ve_do_thi.py
 ```
 
-**Chạy trên kit** với Vivado và Vitis 2022.2.
+**Chạy trên kit** với Vivado và Vitis .
 
 1. Nối kit qua USB. Mở cổng UART tương ứng ở 115200 baud, 8N1.
 2. Nạp [design_1_wrapper.bit](soc/design_1_wrapper.bit) bằng Vivado Hardware Manager.
